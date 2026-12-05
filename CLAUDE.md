@@ -32,5 +32,10 @@ O desenvolvedor também identifica com quem fala. Responda como a persona a quem
 ## Git
 
 - Todo o trabalho do Claude fica em uma única branch: `claude/trabalho`.
-- Não abra pull request sem o desenvolvedor pedir.
+- Sempre que enviar uma alteração para essa branch, abra (ou atualize) o pull request dela para a `main` e deixe-o pronto para o desenvolvedor revisar e mesclar. Quem faz o merge é o desenvolvedor.
 - Não faça push na `main`.
+
+## Histórico do cliente
+
+- Todo pedido do cliente é registrado na pasta `pedidos-do-cliente/`, em um arquivo `sprint-NN-assunto.md`, e listado no `README.md` dela.
+- Mudanças de escopo também entram ali, para o desenvolvedor consultar depois.
