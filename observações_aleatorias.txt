@@ -1,0 +1,6 @@
+O codigo: "pip freeze > requirements.txt",
+Atualiza o requirements.txt com os bibliotecas que o projeto necessita sozinho!
+
+Sempre que criar ou alterar um models.py, rodar (com o ambiente virtual ativo):
+py manage.py makemigrations
+py manage.py migrate
